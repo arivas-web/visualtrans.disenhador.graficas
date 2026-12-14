@@ -10,3 +10,4 @@ Al empezar el siguiente encargo, `/disenar` lo lee, lo incorpora al archivo que 
 -->
 
 2026-12-14 · Antes de la gráfica final, presentar varios conceptos (idea + enfoque visual de cada uno) para elegir; la final se genera sobre el concepto elegido. Hablar como un diseñador más del equipo.
+2026-12-14 · Si no se especifica concepto, elegir el que más engagement genere: situación reconocible + dato concreto o guiño irónico en la interfaz.

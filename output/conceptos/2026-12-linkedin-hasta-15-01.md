@@ -19,3 +19,12 @@ No hay posts programados entre el 24/12 y el 15/01.
 | 10 | 21/12 | Enrique | Riesgos antes de cambiar de software | Grúa pasando un contenedor entre dos buques + "Expedientes abiertos: 1.284 · comprobar" | Puente en obras con tráfico pasando + checklist de transición | Oficina trabajando + diálogo "¿Apagar el sistema antiguo?" botón "Todavía no" |
 | 11 | 21/12 | Laura | Facturar no es ganar | Camión en ruta + tarjeta "Facturado ✓ · Margen real 3 %" en naranja | Mapa con mucho movimiento + panel "Rentabilidad por ruta: sin datos" | Camión repostando + aviso "Coste no previsto añadido" |
 | 12 | 22/12 | Laura | El banco no espera al cierre | Oficina de mañana + notificación "Conciliados 46 · Para revisar 3" | Puerto con línea de tiempo marcada cada 2 h | Aviso "Posición de tesorería: actualizada hace 12 min" |
+
+## Elegidos (criterio: engagement)
+
+1C · 2A · 3A · 4A · 5A · 6A · 7A · 8B · 9A · 10C · 11A · 12A
+
+Criterio: situación reconocible del día a día + un dato concreto o un guiño irónico en la interfaz
+(es lo que más para el scroll y provoca comentarios tipo "esto me pasa"). En el 1 gana el lado
+humano (tiempo recuperado) frente al cuadro de mando; en el 9, el mapa para no repetir el
+"Incoterm" del 7.
